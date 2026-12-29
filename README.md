@@ -15,9 +15,9 @@ Full Stack Developer experienced in building scalable, user-centric applications
 
 ## Let's Connect!
 
-**Portfolio:** [ihza.me](https://ihza.me)  
-**Email:** [hello@ihza.me](mailto:hello@ihza.me)  
-**Instagram:** [@ihza.me](https://instagram.com/ihza.me)  
+**Portfolio:** [ihza.me](https://ihza.page)  
+**Email:** [hello@ihza.me](mailto:ihzahmahendra6661@gmail.com)  
+**Instagram:** [@ihza.me](https://instagram.com/ihza.archive)  
 **WhatsApp:** [+62 896-9207-0270](https://wa.me/6289692070270)
 
 **Location:** Pontianak, Indonesia
